@@ -8,6 +8,12 @@ on:
     branches:
       - main
 
+# The streak workflow also publishes to the output branch.
+# Serialize both deployments so they cannot race while pushing.
+concurrency:
+  group: profile-generated-assets
+  cancel-in-progress: false
+
 jobs:
   generate:
     permissions:
