@@ -29,6 +29,10 @@ jobs:
           path: dist/streak.svg
           token: ${{ secrets.STREAK_STATS_TOKEN }}
 
+      # Normalize ownership in case the generator creates root-owned files.
+      - name: Fix generated asset permissions
+        run: sudo chown -R "$(id -u):$(id -g)" dist
+
       # Preserve both snake variants already published by the other workflow.
       - name: Checkout existing output assets
         uses: actions/checkout@v4
