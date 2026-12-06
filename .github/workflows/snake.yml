@@ -35,7 +35,10 @@ jobs:
           path: output-assets
 
       - name: Preserve streak image
-        run: cp output-assets/streak.svg dist/streak.svg
+        run: |
+          if [ -f output-assets/streak.svg ]; then
+            cp output-assets/streak.svg dist/streak.svg
+          fi
 
       - name: Publish generated assets to output branch
         uses: crazy-max/ghaction-github-pages@v4
