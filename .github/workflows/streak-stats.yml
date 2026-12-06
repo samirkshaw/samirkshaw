@@ -2,7 +2,7 @@ name: Update streak stats
 
 on:
   schedule:
-    - cron: "0 3 * * *" # daily at 03:00 UTC
+    - cron: "0 3 * * *"
   push:
     paths:
       - ".github/workflows/streak-stats.yml"
@@ -11,6 +11,7 @@ on:
 permissions:
   contents: write
 
+# Both profile asset workflows publish to the same branch.
 concurrency:
   group: profile-generated-assets
   cancel-in-progress: false
@@ -28,7 +29,19 @@ jobs:
           path: dist/streak.svg
           token: ${{ secrets.STREAK_STATS_TOKEN }}
 
-      - name: Publish generated SVGs to output branch
+      # Preserve both snake variants already published by the other workflow.
+      - name: Checkout existing output assets
+        uses: actions/checkout@v4
+        with:
+          ref: output
+          path: output-assets
+
+      - name: Preserve snake images
+        run: |
+          cp output-assets/github-contribution-grid-snake.svg dist/
+          cp output-assets/github-contribution-grid-snake-dark.svg dist/
+
+      - name: Publish generated assets to output branch
         uses: crazy-max/ghaction-github-pages@v4
         with:
           target_branch: output
