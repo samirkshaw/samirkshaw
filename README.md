@@ -24,6 +24,12 @@ I care about understanding systems end to end: from data structures and algorith
 **[StockPilot](https://github.com/samirkshaw/StockPilot)** — Autonomous supply-chain decision agent with rolling-origin demand forecasting, supplier and replenishment optimization, disruption simulation, Gemini tool calling, and numeric groundedness checks. Uses simulated inventory and sales data.
 `Python · Pandas · NumPy · Gemini API`
 
+**[Recovery Ring](https://github.com/samirkshaw/recovery-ring)** — Consent-aware UPI fraud investigation prototype with multilingual report intake, verified transaction matching, server-side FIFO fund tracing, recoverability estimates, cross-case ring correlation, and MCP tools for a TrueForge investigation agent. Uses synthetic financial data; freeze requests and complaint actions are simulated, not connected to banks or law enforcement.
+`Node.js · Express · MCP · TrueForge · Supabase · PostgreSQL`
+
+**[Prompt Firewall](https://github.com/samirkshaw/prompt-firewall)** — Prompt-injection and jailbreak screening system combining high-confidence text rules, a fine-tuned DistilBERT classifier, input normalization, sentence-level highlighting, and an output leak guard. Includes a FastAPI backend, React dashboard, and evaluation gates. My team role focused on data curation, evaluation gates, and testing.
+`Python · FastAPI · DistilBERT · PyTorch · React`
+
 **[Dopamine Ledger](https://github.com/samirkshaw/Dopamine_Ledger)** · [Live app](https://dopamine-ledger.vercel.app) — Personal productivity dashboard for habits, tasks, and finances. Refactored from a monolithic component into focused modules and moved from local storage to Supabase-backed accounts and data.
 `React · Vite · Supabase`
 
