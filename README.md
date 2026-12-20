@@ -78,7 +78,7 @@ Learning notes and practice: [DSA in C++](https://github.com/samirkshaw/Data_Str
 
 <img src="https://github-stats-extended.vercel.app/api?username=samirkshaw&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0A0F2C&hide=prs,issues&cache_seconds=3600&v=20261220" width="97%"/>
 
-<img src="./profile/streak.svg" width="97%"/>
+<img src="https://raw.githubusercontent.com/samirkshaw/samirkshaw/output/streak.svg?v=20261220" width="97%"/>
 
 </div>
 
