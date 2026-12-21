@@ -27,7 +27,6 @@ jobs:
         with:
           options: user=samirkshaw&theme=tokyonight&hide_border=true&background=0A0F2C
           path: dist/streak.svg
-          token: ${{ secrets.STREAK_STATS_TOKEN }}
 
       # Normalize ownership in case the generator creates root-owned files.
       - name: Fix generated asset permissions
